@@ -1,4 +1,6 @@
-## Index of wiki page _Introduction_
+## Index
+
+In this wiki page you can find:
 
 1. [How to get the latest docker images](#How-to-get-the-latest-docker-images)
 2. [How to get an specific version of the docker images](#How-to-get-an-specific-version-of-the-docker-images)
