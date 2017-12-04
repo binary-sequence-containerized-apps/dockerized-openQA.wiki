@@ -2,13 +2,13 @@
 
 In this wiki page you can find:
 
-1. [How to get the latest docker images](#How-to-get-the-latest-docker-images)
-2. [How to build the docker images yourself](#How-to-build-the-docker-images-yourself)
-3. [How to get an specific version of the docker images](#How-to-get-an-specific-version-of-the-docker-images)
-4. [Test the webui](#Test-the-webui)
-5. [Test the worker](#Test-the-worker)
-6. [Get tests and needles for testing openSUSE](#Get-tests-and-needles-for-testing-openSUSE)
-7. [Clone a job](#Clone-a-job)
+1. [How to get the latest docker images](#1-how-to-get-the-latest-docker-images)
+2. [How to build the docker images yourself](#2-how-to-build-the-docker-images-yourself)
+3. [How to get an specific version of the docker images](#3-how-to-get-an-specific-version-of-the-docker-images)
+4. [Test the webui](#4-test-the-webui)
+5. [Test the worker](#5-test-the-worker)
+6. [Get tests and needles for testing openSUSE](#6-get-tests-and-needles-for-testing-openSUSE)
+7. [Clone a job](#7-clone-a-job)
 
 
 * This page expects that you already have some knowledge about docker and openQA. Please find the official documentation at:
