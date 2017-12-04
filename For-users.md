@@ -7,7 +7,7 @@ In this wiki page you can find:
 3. [How to get an specific version of the docker images](#3-how-to-get-an-specific-version-of-the-docker-images)
 4. [Test the webui](#4-test-the-webui)
 5. [Test the worker](#5-test-the-worker)
-6. [Get tests and needles for testing openSUSE](#6-get-tests-and-needles-for-testing-openSUSE)
+6. [Get tests and needles for testing openSUSE](#6-get-tests-and-needles-for-testing-opensuse)
 7. [Clone a job](#7-clone-a-job)
 
 
@@ -85,7 +85,7 @@ user@pc:~$ docker run -d --privileged --name openqa_worker --link openqa_webui:o
 
 The worker should automatically connect to your webui. You can see in your browser if your worker is connected at http://localhost/admin/workers.
 
-## 6. Get tests and needles for testing openSUSE.
+## 6. Get tests and needles for testing openSUSE
 
 openQA provides a script that automatically downloads the tests and the needles for openSUSE.
 
