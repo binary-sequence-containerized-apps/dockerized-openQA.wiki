@@ -27,6 +27,8 @@ Each docker image is also tagged with a _build date_. This helps to find the Doc
 
 If an image has the tag _2017-11-24_, the Dockerfile used may have version _2017-11-24_ or less (like _2017-11-22_).
 
+The images tag can also contain the version of openQA package: eg. _2017-12-11_4.5.1511814842.53907890-1.1_
+
 
 ## Git tags
 
