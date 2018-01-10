@@ -85,6 +85,9 @@ user@pc:~$ docker run -d --privileged --name openqa_worker --link openqa_webui:o
 
 The worker should automatically connect to your webui. You can see in your browser if your worker is connected at http://localhost/admin/workers.
 
+#### known pitfalls:
+- [worker-doesnt-download-assets-from-webui](https://github.com/binary-sequence-dockerized-apps/dockerized-openQA/wiki/Pitfalls#worker-doesnt-download-assets-from-webui)
+
 ## 6. Get tests and needles for testing openSUSE
 
 openQA provides a script that automatically downloads the tests and the needles for openSUSE.
@@ -104,3 +107,6 @@ To clone a job, you have to execute the script clone_job in the webui container.
 ## when the container webui is running
 user@pc:~$ docker exec -it --user geekotest openqa_webui /var/lib/openqa/script/clone_job.pl --host localhost --from https://openqa.opensuse.org 541932
 ```
+
+#### known pitfalls:
+- [using-docker-volumes](https://github.com/binary-sequence-dockerized-apps/dockerized-openQA/wiki/Pitfalls#using-docker-volumes)
