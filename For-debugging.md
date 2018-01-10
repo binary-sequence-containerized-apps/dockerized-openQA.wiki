@@ -17,3 +17,6 @@ docker run --privileged --rm -it --name openqa_worker --link openqa_webui:openqa
 # then
 root@container:~# /usr/share/openqa/script/worker --verbose --instance 1
 ```
+
+###### known pitfalls:
+- [using-docker-volumes](https://github.com/binary-sequence-dockerized-apps/dockerized-openQA/wiki/Pitfalls#using-docker-volumes)
